@@ -1,0 +1,18 @@
+{
+  "author": [
+    "unstableCogs"
+  ],
+  "install_msg": "Thank you for installing the Mass Outreach & Review System cog!",
+  "name": "MORS",
+  "short": "A multi-step system for mass outreach and reviews.",
+  "description": "Manages a complete workflow for user outreach, including ad submission, time selection, and final reviews.",
+  "tags": [
+    "mass",
+    "outreach",
+    "review",
+    "tickets",
+    "utility"
+  ],
+  "requirements": [],
+  "end_user_data_statement": "This cog stores user IDs, ticket information, and submitted reviews persistently for record-keeping purposes."
+}

@@ -1,0 +1,58 @@
+Of course. Based on our detailed conversations, here is the assisted development plan I would recommend for this project.
+
+## ## Core Architecture: The Blueprint Method
+Our foundational strategy is to build a **single, modular codebase** using the Red-DiscordBot framework. This "blueprint" will contain all the features (cogs) required for the project. From this single source, we will run **three separate, independent bot instances**.
+
+* **Instance 1:** Kenken
+* **Instance 2:** Sollune
+* **Instance 3:** Solstira
+
+This gives us the best of both worlds: maximum development efficiency and distinct, thematically appropriate bots for each of your servers.
+
+
+
+---
+## ## Module (Cog) Breakdown
+We will develop the following distinct modules based on your requirements:
+
+1.  **Unified ModMail System:** A robust, forum-channel-style ModMail that will be the core of all three bots. It will handle incoming DMs and serve as the backend for other ticket-like systems.
+
+2.  **Welcomer:** A simple module for Solstira and Sollune to greet new users and assign roles, using the custom formatting you provide.
+
+3.  **Ko-fi Integrated Shop:** A module for Sollune that acts as a front-end for your Ko-fi store. It will handle user commands to place orders and submit reviews.
+
+4.  **Mass Outreach & Review System:** This will be the most complex module for Kenken. It will manage the entire multi-step workflow you detailed, from ticket creation and ad selection to the queue, posting, and the final mass review submission. We will use Discord Modals and Buttons to make the user input steps as clean as possible.
+
+5.  **Independent Service Review:** A separate command for Kenken that allows users to submit a service review without being inside an active ticket. This system will require its own database table to store and retrieve reviews.
+
+---
+## ## Phased Development Roadmap
+Here is a logical, step-by-step approach to building the project:
+
+### ### Phase 1: Setup and Foundation (1-2 Days)
+* Set up the development environment and the Red-DiscordBot framework.
+* Create the three separate bot applications in the Discord Developer Portal to get their unique tokens.
+* Establish the core bot instances (Kenken, Sollune, Solstira) connected to the shared codebase.
+
+### ### Phase 2: Foundational Modules (3-5 Days)
+* Develop the **Welcomer** module. It's a straightforward feature and a good way to start.
+* Build the core **Unified ModMail System**. This is the most critical reusable component, so we'll perfect its functionality here.
+
+### ### Phase 3: Complex Feature Development (7-10 Days)
+* Develop the **Ko-fi Integrated Shop** module, focusing on creating a smooth user experience for ordering and reviewing.
+* Tackle the **Mass Outreach & Review System**. This will be the most time-intensive part, and we will build and test each step of the workflow you described.
+* Build the **Independent Service Review** command and its database backend.
+
+### ### Phase 4: Integration, Testing, and Client Review (3-4 Days)
+* Deploy all completed modules to the three bot instances on a private test server.
+* Conduct thorough testing on all features.
+* Invite you, the client, to the test server to review the functionality, provide feedback, and request any minor adjustments.
+
+### ### Phase 5: Final Deployment and Handover (1 Day)
+* Deploy the fully tested and approved bots to their final destination servers.
+* Provide a brief overview or documentation on how to use any admin-specific commands.
+* Transfer ownership or management responsibilities as required.
+
+---
+## ## Next Steps
+The immediate next step is to formalize these points into a **project specification document**. This document will serve as our definitive guide throughout development. Once you give that document a final approval, we can begin Phase 1.
